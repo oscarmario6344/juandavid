@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Evaluador de Conocimientos</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+  <!-- Encabezado -->
+  <header class="main-header">
+    <h2>Demuestra lo aprendido de este tiempo</h2>
+    <p>¡Prepárate en los estudios de informatica!</p>
+  </header>
+
+  <!-- Contenido principal -->
+  <div class="container">
+    <div class="card">
+      <!-- Sombrero de egresado (SVG) -->
+      <div class="graduation-hat">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="80"
+          height="80"
+          viewBox="0 0 64 64"
+          fill="none"
+          stroke="#00A1E0"
+          stroke-width="2"
+          stroke-linejoin="round"
+        >
+          <path d="M32 12 L2 28 L32 44 L62 28 L32 12 Z" />
+          <path d="M22 28 L22 44 L42 44 L42 28" />
+          <circle cx="32" cy="54" r="4" stroke="#0070A0" stroke-width="2" fill="#00A1E0" />
+        </svg>
+      </div>
+
+      <h1>¡Bienvenido estudiante!</h1>
+      <p>
+        Concéntrate y responde💪. Son 5 preguntas aleatorias extraidas del banco de preguntas, Cada uno vale <strong>9 puntos</strong>.
+      </p>
+
+      <!-- Área de la pregunta -->
+      <div id="quiz-container"></div>
+
+      <!-- Resultado final -->
+      <div id="result"></div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="main-footer">
+  <p>© 2025 BTH SISTEMAS I. - Desarrollado por pacheco y jose man✅</p>
+  <p>
+    Visita nuestro canal:
+    <a href="https://www.youtube.com/@lidiaventuraneque6863" target="_blank" rel="noopener noreferrer">
+      YouTube / galarzaventura
+    </a>
+  </p>
+</footer>
+
+  <!-- Scripts -->
+  <script src="js/questions.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
